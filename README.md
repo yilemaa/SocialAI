@@ -2,6 +2,12 @@
 
 SocialAI is a full-stack social media web app. Users can sign up, post images and videos, search posts by keyword or by user, and **generate images from text prompts with OpenAI DALL·E 3**.
 
+## Demo
+
+<img src="docs/demo.gif" width="300" alt="Demo">
+
+Sign up, log in, and generate an image from a text prompt (shown on mobile, 2x speed). ▶ [Watch the full demo video](docs/demo.mp4)
+
 ## Features
 
 - **Authentication**: sign up and sign in; protected API routes use **JWT** (HS256) middleware.
